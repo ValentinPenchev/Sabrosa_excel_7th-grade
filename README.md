@@ -1,0 +1,1 @@
+Sabrosa — статичен сайт. Качете index.html, style.css и папките assets и files в корена на GitHub хранилището. Settings → Pages → Deploy from a branch → main / root. Петте XLSX файла съдържат лист Условие. Новите данни са учебни и в USD, за съответствие с оригиналите. Сайтът не изисква сървър.
